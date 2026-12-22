@@ -5,7 +5,7 @@
 </p>
 <br>
 
-[Download _Clericus_.](https://github.com/thomasvx/clericus/releases/download/v261114/clericus_setup.exe)
+[Download _Clericus_.](https://github.com/thomasvx/clericus/releases/download/v261204/clericus_setup.exe)
 
 * Laad meldingenrapporten.  
 * Bekijk per leerling welke meldingen, acties, brieven en meldingen nodig zijn volgens de verzuimkaart.  
